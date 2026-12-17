@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1a1023">
+<meta name="robots" content="noindex">
+<title>K-pop Café: One Shift</title>
+<meta name="description" content="Run one shift at a fictional Hongdae café. Read the room, make one move, and see what lands on the receipt.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main class="shell">
+<header class="top"><span>HONGDAE, SEOUL</span><span>STRATEGY SIM · 1 MIN</span></header>
+<section class="hero">
+<img id="art" src="./open.webp" alt="" width="1200" height="580">
+<div class="mast"><p>THE CAFÉ IS YOURS</p><h1>K-pop Café<span>One Shift</span></h1></div>
+</section>
+<div class="content">
+<div class="tabs" role="group" aria-label="Choose a shift">
+<button data-shift="rush" aria-pressed="true">Encore rush</button>
+<button data-shift="quiet" aria-pressed="false">Quiet afternoon</button>
+</div>
+<section id="view" aria-label="Current shift"></section>
+<noscript><p>Enable JavaScript to play the shift.</p></noscript>
+<footer>Fictional shift, fictional numbers. <a href="https://deepaknair.com/2026/12/12/k-pop-cafe-ai-business-strategy-simulation-case-study/">Read the original café case study</a>.</footer>
+</div>
+</main>
+<script type="module" src="./game.mjs"></script>
+</body>
+</html>

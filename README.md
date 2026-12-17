@@ -51,4 +51,4 @@ node --test test/rules.test.mjs
 
 Operating profit includes any promotion cost. A seat purchase is deducted from ending cash, not counted twice. All amounts are simulated in Korean won.
 
-The export was checked byte-for-byte against the six deployed runtime files. A local HTTP smoke test under the project subpath can be repeated with `python3 test/smoke.py`. Real GitHub Pages deployment and on-device Safari were not tested during packaging.
+The export was checked byte-for-byte against the six deployed runtime files. A local HTTP smoke test under the project subpath can be repeated with `python3 test/smoke.py`. Deployment smoke checks are separate from these local tests.
